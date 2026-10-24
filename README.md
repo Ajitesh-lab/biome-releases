@@ -1,11 +1,24 @@
-# Biome Releases
+# Biome for macOS
 
-Public release assets (macOS DMGs) for [Biome](https://biomeai.uk).
+Public downloads and release history for [Biome](https://biomeai.uk), a personal AI agent for Mac.
 
-These power the website download button and the in-app Sparkle auto-update feed
-([appcast.xml](https://biomeai.uk/appcast.xml)). Application source is maintained
-in a separate private repository.
+**[Download the latest release](https://github.com/Ajitesh-lab/biome-releases/releases/latest)** · [Website](https://biomeai.uk) · [All releases](https://github.com/Ajitesh-lab/biome-releases/releases)
 
-| Version | Download |
-|---------|----------|
-| 1.5.1 (latest) | [Biome-1.5.1.dmg](https://github.com/Ajitesh-lab/biome-releases/releases/download/v1.5.1/Biome-1.5.1.dmg) |
+## About Biome
+
+Biome helps with tasks across your browser, local files, and code, with persistent context and approval before sensitive actions.
+
+## Downloads and updates
+
+Open the latest release above and choose the macOS `.dmg` from its assets. Older versions are available in the release history.
+
+This repository hosts the release assets used by the website's download button and the app's Sparkle auto-update feed:
+
+- [Latest release](https://github.com/Ajitesh-lab/biome-releases/releases/latest)
+- [Update feed](https://biomeai.uk/appcast.xml)
+
+Application source is maintained separately in a private repository.
+
+## Support
+
+Visit [biomeai.uk](https://biomeai.uk/#support) for support and product information.
